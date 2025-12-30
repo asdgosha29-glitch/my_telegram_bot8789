@@ -1,0 +1,2 @@
+worker: python botclicker.py
+web: python -m http.server $PORT
